@@ -28,6 +28,7 @@ class SiteNavbar extends HTMLElement {
           <a href="contact.html">Contact Us</a>
           <a href="downloads.html">Downloads</a>
           <a href="team.html">The Team</a>
+          <a href="https://wiki.zanop-technologies.cc.cd/" target="_blank">Wiki</a>
         </nav>
       </header>
     `;
